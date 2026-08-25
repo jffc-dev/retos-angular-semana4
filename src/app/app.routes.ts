@@ -12,8 +12,8 @@ export const routes: Routes = [
   {path: 'reto-01', component: Reto01CounterService, children: [
     {path: ':prueba', component: Reto01CounterService}
   ]},
-  {path: 'reto-02', component: Reto02ThemeService},
-  {path: 'reto-03', component: Reto03NotificationService},
+  {path: 'reto-02', loadComponent: () => import('./features/reto-02-theme-service/reto-02-theme-service').then(n => n.Reto02ThemeService)},
+  {path: 'reto-03', loadComponent: () => import('./features/reto-03-notification-service/reto-03-notification-service').then(n => n.Reto03NotificationService)},
   {path: 'reto-04', component: Reto04Productos},
   {path: '**', component: NotFoundComponent},
 ];
