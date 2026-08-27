@@ -1,0 +1,20 @@
+<section class="max-w-3xl">
+  <h2 class="text-xl font-semibold text-slate-900">Reto 2 · TemaService</h2>
+  <p class="mt-1 mb-5 text-sm text-slate-600">
+    El header, el sidebar y el footer no se pasan datos entre ellos. Los tres leen el
+    mismo <code class="bg-slate-100 px-1 rounded">TemaService</code>, por eso cambian
+    juntos al tocar el boton.
+  </p>
+
+  <div
+    class="overflow-hidden rounded-xl border shadow-sm"
+    [class.bg-slate-900]="temaService.claseTema() === 'dark'"
+    [class.border-slate-700]="temaService.claseTema() === 'dark'"
+    [class.bg-white]="temaService.claseTema() === 'light'"
+    [class.border-slate-200]="temaService.claseTema() === 'light'"
+  >
+    <app-tema-header />
+    <app-tema-sidebar />
+    <app-tema-footer />
+  </div>
+</section>

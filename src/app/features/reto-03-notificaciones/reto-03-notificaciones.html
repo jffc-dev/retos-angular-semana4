@@ -1,0 +1,36 @@
+<section class="max-w-3xl">
+  <h2 class="text-xl font-semibold text-slate-900">Reto 3 · NotificacionService</h2>
+  <p class="mt-1 mb-5 text-sm text-slate-600">
+    Esta pantalla dispara las notificaciones y el
+    <code class="bg-slate-100 px-1 rounded">ToastContainer</code> las muestra, sin que
+    ninguno de los dos sepa del otro. Se cierran solas a los 3 segundos.
+  </p>
+
+  <div class="flex flex-wrap gap-3">
+    <button
+      type="button"
+      class="rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-emerald-700"
+      (click)="notificacionService.show('Se guardo el jersey correctamente', 'exito')"
+    >
+      Mostrar exito
+    </button>
+
+    <button
+      type="button"
+      class="rounded-xl bg-red-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-red-700"
+      (click)="notificacionService.show('No se pudo conectar con la tienda', 'error')"
+    >
+      Mostrar error
+    </button>
+
+    <button
+      type="button"
+      class="rounded-xl bg-slate-700 px-4 py-2.5 text-sm font-medium text-white hover:bg-slate-800"
+      (click)="notificacionService.show('Tienes 3 jerseys en el carrito', 'info')"
+    >
+      Mostrar info
+    </button>
+  </div>
+
+  <app-toast-container />
+</section>

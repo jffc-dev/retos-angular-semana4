@@ -1,6 +1,41 @@
-<div class="botones">
-  <button (click)="redireccionar('reto-01/100')">Redireccionar programaticamente a reto 01</button>
-  <button (click)="redireccionar('reto-02')">Redireccionar programaticamente a reto 02</button>
-  <button (click)="redireccionar('reto-03')">Redireccionar programaticamente a reto 03</button>
-  <button (click)="redireccionar('reto-04')">Redireccionar programaticamente a reto 04</button>
-</div>
+<section class="max-w-3xl">
+  <h2 class="text-2xl font-bold text-slate-800">Retos de la semana 4</h2>
+  <p class="mt-2 text-slate-600">
+    Servicios, inyeccion de dependencias, HttpClient y rutas. Los botones de abajo
+    navegan desde el codigo con <code class="bg-slate-100 px-1 rounded">router.navigate()</code>.
+  </p>
+
+  <div class="mt-6 flex flex-col gap-3">
+    <button
+      type="button"
+      class="w-full rounded-full bg-amber-50 px-6 py-3 text-left text-slate-800 hover:bg-amber-100 transition-colors"
+      (click)="redireccionar('/reto-01')"
+    >
+      Redireccionar programaticamente a reto 01
+    </button>
+
+    <button
+      type="button"
+      class="w-full rounded-full bg-amber-50 px-6 py-3 text-left text-slate-800 hover:bg-amber-100 transition-colors"
+      (click)="redireccionar('/reto-02')"
+    >
+      Redireccionar programaticamente a reto 02
+    </button>
+
+    <button
+      type="button"
+      class="w-full rounded-full bg-amber-50 px-6 py-3 text-left text-slate-800 hover:bg-amber-100 transition-colors"
+      (click)="redireccionar('/reto-03')"
+    >
+      Redireccionar programaticamente a reto 03
+    </button>
+
+    <button
+      type="button"
+      class="w-full rounded-full bg-amber-50 px-6 py-3 text-left text-slate-800 hover:bg-amber-100 transition-colors"
+      (click)="redireccionar('/reto-04')"
+    >
+      Redireccionar programaticamente a reto 04
+    </button>
+  </div>
+</section>
