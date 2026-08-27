@@ -1,9 +1,15 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-not-found',
   imports: [],
   templateUrl: './not-found.html',
-  styleUrl: './not-found.css',
 })
-export class NotFoundComponent {}
+export class NotFound {
+  private router = inject(Router);
+
+  irAlHome() {
+    this.router.navigate(['/home']);
+  }
+}

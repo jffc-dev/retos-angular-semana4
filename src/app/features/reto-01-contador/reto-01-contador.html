@@ -1,0 +1,19 @@
+<section class="max-w-3xl">
+  <h2 class="text-xl font-semibold text-slate-900">Reto 1 · ContadorService</h2>
+  <p class="mt-1 mb-5 text-sm text-slate-600">
+    Los dos componentes son hermanos, no hay padre ni hijo entre ellos. Comparten el
+    mismo numero porque los dos inyectan el mismo <code class="bg-slate-100 px-1 rounded">ContadorService</code>.
+    Sube el de A y mira como cambia el de B.
+  </p>
+
+  @if (valorDeLaRuta) {
+    <p class="mb-5 rounded-lg bg-slate-100 px-4 py-2 text-sm text-slate-700">
+      Parametro recibido por la ruta: <strong>{{ valorDeLaRuta }}</strong>
+    </p>
+  }
+
+  <div class="grid gap-4 sm:grid-cols-2">
+    <app-contador-a />
+    <app-contador-b />
+  </div>
+</section>

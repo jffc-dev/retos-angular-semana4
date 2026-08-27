@@ -5,20 +5,12 @@ import { Router } from '@angular/router';
   selector: 'app-home',
   imports: [],
   templateUrl: './home.html',
-  styleUrl: './home.css',
 })
-export class HomeComponent {
+export class Home {
+  private router = inject(Router);
 
-  private router = inject(Router)
-
-  redireccionar(ruta: string){
-    this.router.navigate([ruta])
+  // Navegacion programatica: no usamos routerLink, navegamos desde el codigo.
+  redireccionar(ruta: string) {
+    this.router.navigate([ruta]);
   }
 }
-
-
-// OJO estamos en http://localhost:4200/home
-
-// Al usar rutas absolutas -> http://localhost:4200/reto-02
-
-// Al usar rutas relativas -> http://localhost:4200/home/reto-02

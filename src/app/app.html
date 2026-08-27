@@ -1,8 +1,51 @@
-<nav class="navbar">
-  <a routerLink="">Home</a>
-  <a routerLink="/reto-01/100" routerLinkActive="link-activo">Reto 01</a>
-  <a routerLink="/reto-02" routerLinkActive="link-activo">Reto 02</a>
-  <a routerLink="/reto-03" routerLinkActive="link-activo">Reto 03</a>
-  <a routerLink="/reto-04" routerLinkActive="link-activo">Reto 04</a>
-</nav>
-<router-outlet/>
+<div class="min-h-screen bg-slate-50">
+  <nav class="flex flex-wrap gap-3 p-6">
+    <a
+      routerLink="/home"
+      routerLinkActive="bg-slate-900 text-white"
+      class="rounded-xl bg-slate-200 px-6 py-3 font-medium text-slate-800 hover:bg-slate-300 transition-colors"
+    >
+      Home
+    </a>
+
+    <a
+      routerLink="/reto-01/100"
+      routerLinkActive="bg-slate-900 text-white"
+      class="rounded-xl bg-slate-200 px-6 py-3 font-medium text-slate-800 hover:bg-slate-300 transition-colors"
+    >
+      Reto 01
+    </a>
+
+    <a
+      routerLink="/reto-02"
+      routerLinkActive="bg-slate-900 text-white"
+      class="rounded-xl bg-slate-200 px-6 py-3 font-medium text-slate-800 hover:bg-slate-300 transition-colors"
+    >
+      Reto 02
+    </a>
+
+    <a
+      routerLink="/reto-03"
+      routerLinkActive="bg-slate-900 text-white"
+      class="rounded-xl bg-slate-200 px-6 py-3 font-medium text-slate-800 hover:bg-slate-300 transition-colors"
+    >
+      Reto 03
+    </a>
+
+    <a
+      routerLink="/reto-04"
+      routerLinkActive="bg-slate-900 text-white"
+      class="rounded-xl bg-slate-200 px-6 py-3 font-medium text-slate-800 hover:bg-slate-300 transition-colors"
+    >
+      Reto 04
+    </a>
+  </nav>
+
+  <main class="px-6 pb-12">
+    <router-outlet />
+  </main>
+
+  <footer class="border-t border-slate-200 px-6 py-6 text-sm text-slate-500">
+    Retos semana 4 · Angular · Tecsup — Fabrizio Allcca
+  </footer>
+</div>

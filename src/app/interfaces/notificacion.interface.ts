@@ -1,4 +1,4 @@
-export type TipoNotificacion = 'info' | 'exito' | 'error' | 'advertencia';
+export type TipoNotificacion = 'exito' | 'error' | 'info';
 
 export interface INotificacion {
   id: number;
