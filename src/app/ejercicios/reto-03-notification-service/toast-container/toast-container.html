@@ -1,5 +1,31 @@
 <div class="fixed top-4 right-4 z-50 flex w-72 flex-col gap-2">
-  <!-- Pendiente: inyecta NotificationService y recorre
-  notificationService.notificaciones() con @for para renderizar cada toast,
-  con un botón que llame notificationService.dismiss(id). -->
+  @for (notificacion of notificationService.notificaciones(); track notificacion.id) {
+    <div
+      class="flex items-start justify-between gap-2 rounded-lg border px-4 py-3 text-sm shadow-lg"
+      [class.bg-emerald-50]="notificacion.tipo === 'exito'"
+      [class.border-emerald-300]="notificacion.tipo === 'exito'"
+      [class.text-emerald-800]="notificacion.tipo === 'exito'"
+      [class.bg-red-50]="notificacion.tipo === 'error'"
+      [class.border-red-300]="notificacion.tipo === 'error'"
+      [class.text-red-800]="notificacion.tipo === 'error'"
+      [class.bg-amber-50]="notificacion.tipo === 'advertencia'"
+      [class.border-amber-300]="notificacion.tipo === 'advertencia'"
+      [class.text-amber-800]="notificacion.tipo === 'advertencia'"
+      [class.bg-blue-50]="notificacion.tipo === 'info'"
+      [class.border-blue-300]="notificacion.tipo === 'info'"
+      [class.text-blue-800]="notificacion.tipo === 'info'"
+    >
+      <p class="flex-1">{{ notificacion.mensaje }}</p>
+      <button
+        type="button"
+        (click)="notificationService.dismiss(notificacion.id)"
+        class="font-bold text-slate-400 hover:text-slate-600"
+        aria-label="Cerrar notificación"
+      >
+        ×
+      </button>
+    </div>
+  } @empty {
+    <p class="text-center text-xs text-slate-400">Sin notificaciones</p>
+  }
 </div>

@@ -10,4 +10,6 @@ export class HeaderComponent {
   // TODO: inyecta ThemeService con inject() en una propiedad "themeService"
   // para leer themeService.claseTema() y llamar themeService.toggleTema()
   // desde el botón del template.
+    public themeService = inject(ThemeService)
+
 }

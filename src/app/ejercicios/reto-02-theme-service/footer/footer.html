@@ -1,3 +1,9 @@
-<footer class="border-t border-slate-200 px-6 py-3 text-center text-xs text-slate-500">
-  Pendiente: mostrar el tema actual con themeService.claseTema()
+<footer
+  class="border-t px-6 py-3 text-center text-xs"
+  [class.border-slate-200]="themeService.claseTema() === 'light'"
+  [class.text-slate-500]="themeService.claseTema() === 'light'"
+  [class.border-slate-700]="themeService.claseTema() === 'dark'"
+  [class.text-slate-400]="themeService.claseTema() === 'dark'"
+>
+  Tema actual: {{ themeService.claseTema() }}
 </footer>

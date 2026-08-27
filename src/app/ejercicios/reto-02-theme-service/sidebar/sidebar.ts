@@ -7,7 +7,5 @@ import { ThemeService } from '../../../services/theme-service';
   templateUrl: './sidebar.html',
 })
 export class SidebarComponent {
-  // TODO: inyecta ThemeService con inject() en una propiedad "themeService"
-  // para leer themeService.claseTema() y aplicar los estilos del template
-  // según el tema activo.
+  public themeService = inject(ThemeService);
 }

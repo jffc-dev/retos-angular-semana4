@@ -1,11 +1,18 @@
 <section class="mx-auto max-w-3xl">
   <h2 class="mb-1 text-xl font-semibold text-slate-900">Reto 2 · ThemeService</h2>
   <p class="mb-4 text-sm text-slate-600">
-    Pendiente: inyecta <code>ThemeService</code> aquí y en cada hijo, y usa
-    <code>themeService.claseTema()</code> para pintar el contenedor.
+    El tema se comparte entre <code>header</code>, <code>sidebar</code> y
+    <code>footer</code> a través de <code>ThemeService</code>. Usa el botón
+    del header para alternar entre claro y oscuro.
   </p>
 
-  <div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+  <div
+    class="overflow-hidden rounded-xl border shadow-sm"
+    [class.bg-white]="themeService.claseTema() === 'light'"
+    [class.border-slate-200]="themeService.claseTema() === 'light'"
+    [class.bg-slate-900]="themeService.claseTema() === 'dark'"
+    [class.border-slate-700]="themeService.claseTema() === 'dark'"
+  >
     <app-header />
     <app-sidebar />
     <app-footer />

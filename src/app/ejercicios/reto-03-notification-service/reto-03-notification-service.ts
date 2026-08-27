@@ -8,8 +8,5 @@ import { NotificationService } from '../../services/notification-service';
   templateUrl: './reto-03-notification-service.html',
 })
 export class Reto03NotificationService {
-  // TODO: inyecta NotificationService con inject() en una propiedad
-  // "notificationService" y úsala en los botones del template para llamar
-  // notificationService.show(mensaje, tipo) con distintos tipos
-  // ('info' | 'exito' | 'error' | 'advertencia').
+  public notificationService = inject(NotificationService);
 }
